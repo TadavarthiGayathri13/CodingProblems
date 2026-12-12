@@ -24,6 +24,7 @@ Contains coding problems
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0283-move-zeroes) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0485-max-consecutive-ones) |
 | [0713-subarray-product-less-than-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0713-subarray-product-less-than-k) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0745-find-smallest-letter-greater-than-target) |
@@ -83,6 +84,7 @@ Contains coding problems
 | [0001-two-sum](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0169-majority-element) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Dynamic Programming
@@ -116,6 +118,7 @@ Contains coding problems
 | [0075-sort-colors](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0169-majority-element) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
