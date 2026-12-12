@@ -24,6 +24,7 @@ Contains coding problems
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -88,6 +89,7 @@ Contains coding problems
 | [0073-set-matrix-zeroes](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -157,6 +159,7 @@ Contains coding problems
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0219-contains-duplicate-ii) |
 | [0713-subarray-product-less-than-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0713-subarray-product-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
