@@ -30,6 +30,7 @@ Contains coding problems
 | [0349-intersection-of-two-arrays](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0713-subarray-product-less-than-k) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0745-find-smallest-letter-greater-than-target) |
 | [0977-squares-of-a-sorted-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0977-squares-of-a-sorted-array) |
@@ -94,6 +95,7 @@ Contains coding problems
 | [0219-contains-duplicate-ii](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0560-subarray-sum-equals-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0560-subarray-sum-equals-k) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Dynamic Programming
@@ -169,6 +171,7 @@ Contains coding problems
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0713-subarray-product-less-than-k) |
 ## Counting
 |  |
