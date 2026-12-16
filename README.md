@@ -33,6 +33,7 @@ Contains coding problems
 | [0485-max-consecutive-ones](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0724-find-pivot-index) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0745-find-smallest-letter-greater-than-target) |
 | [0977-squares-of-a-sorted-array](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0977-squares-of-a-sorted-array) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/1421-find-numbers-with-even-number-of-digits) |
@@ -175,6 +176,7 @@ Contains coding problems
 | [0238-product-of-array-except-self](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/TadavarthiGayathri13/CodingProblems/tree/master/0724-find-pivot-index) |
 ## Counting
 |  |
 | ------- |
